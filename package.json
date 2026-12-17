@@ -1,0 +1,22 @@
+{
+  "name": "folder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+  "dev": "vite"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faizanfaizan72628-alt/Students-Records.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faizanfaizan72628-alt/Students-Records/issues"
+  },
+  "homepage": "https://github.com/faizanfaizan72628-alt/Students-Records#readme",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
